@@ -7,6 +7,9 @@ extern "C" void radiant_summit();
 extern "C" void bright_orbit();
 
 static void run_ops() {
+    push_max_binary_heap();
+    xor_checksum();
+    check_banker_safe_state();
     compute_crc_nibble_table();
 }
 
